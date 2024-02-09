@@ -16,9 +16,7 @@ mv .\pie_menyu_editor\build\windows\x64\runner\Release\ .\Release\PieMenyuEditor
 mv .\pie_menyu\build\windows\x64\runner\Release\ .\Release\PieMenyu\
 ```
 
-2. **File Structure:**
-
-After completing the steps above, you should find the built executables within the following directory structure:
+2. After completing the steps above, you should find the built executables within the following directory structure:
 
 ```
 project_root/
