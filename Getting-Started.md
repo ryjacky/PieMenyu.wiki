@@ -26,7 +26,7 @@ flutter build linux
 cd ../pie_menyu_editor/
 flutter build linux
 cd ../
-del Release/
+rm -rf Release/
 mkdir Release/
 mv ./pie_menyu_editor/build/linux/x64/runner/Release/ ./Release/PieMenyuEditor
 mv ./pie_menyu/build/linux/x64/runner/Release/ ./Release/PieMenyu/
